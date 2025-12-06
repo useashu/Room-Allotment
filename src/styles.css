@@ -1,0 +1,20 @@
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; padding: 20px; }
+.app { max-width: 1000px; margin: 0 auto; }
+.controls { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+.controls label { display: flex; align-items: center; gap: 8px; }
+.buttons button { margin-right: 8px; }
+.building { border: 1px solid #ddd; padding: 12px; background: #fafafa; }
+.floor-row { display: flex; align-items: center; padding: 6px 0; border-bottom: 1px solid #eee; }
+.floor-label { width: 80px; font-weight: 600; }
+.rooms { display: flex; gap: 6px; flex-wrap: nowrap; }
+.room { width: 60px; height: 40px; border-radius: 6px; display: flex; align-items: center; justify-content: center; cursor: pointer; border: 1px solid #ccc; }
+.room .num { font-size: 12px; }
+.room.available { background: #e6ffed; }
+.room.booked { background: #d7e9ff; border: 2px solid #4b8cff; }
+.room.occupied { background: #ffdede; }
+.legend { margin-top: 12px; display: flex; gap: 12px; }
+.legend .box { display: inline-block; width: 18px; height: 14px; margin-right: 6px; vertical-align: middle; }
+.legend .box.available { background: #e6ffed; border:1px solid #ccc }
+.legend .box.booked { background: #d7e9ff; border:2px solid #4b8cff }
+.legend .box.occupied { background: #ffdede }
+.message { margin-bottom: 8px; }
